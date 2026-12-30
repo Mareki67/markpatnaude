@@ -24,11 +24,23 @@
 .article-nav{background:var(--bg);padding:64px 0;border-top:1px solid var(--border)}
 .article-nav-inner{max-width:760px;margin:0 auto}.article-nav p{color:var(--muted);line-height:1.7;margin-bottom:20px}
 @media(max-width:850px){.article-hero{padding:72px 0 56px}.article-section{padding:64px 0 72px}.article-callout{padding:24px}}
-.article-body h3{font-size:1.35rem;margin:32px 0 14px}.article-body a{text-decoration:underline}.article-body ul{padding-left:1.4rem}.article-body li{font-size:1.12rem;line-height:1.65;margin-bottom:16px}.article-hero h1{overflow-wrap:anywhere}</style></head><body>
+.article-body h3{font-size:1.35rem;margin:32px 0 14px}.article-body a{text-decoration:underline}.article-body ul{padding-left:1.4rem}.article-body li{font-size:1.12rem;line-height:1.65;margin-bottom:16px}.article-hero h1{overflow-wrap:anywhere}
+.article-hero .container{display:grid;grid-template-columns:minmax(0,1fr);gap:32px;align-items:center}
+.article-hero-art{display:block;width:100%;height:auto;border-radius:8px}
+.article-hero h1{text-wrap:balance}
+@media(min-width:960px){
+.article-hero .container{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,4vw,56px)}
+.article-hero{padding:72px 0}
+.article-hero h1{font-size:clamp(2.75rem,4.6vw,3.625rem)}
+.article-subtitle{font-size:1.25rem}
+}
+</style></head><body>
 <header class="site-header"><div class="container nav"><a href="/" class="brand">Mark Patnaude</a><nav aria-label="Primary navigation"><ul class="nav-links"><li><a href="/leadership/">Leadership</a></li><li><a href="/articles/">Writing &amp; Ideas</a></li><li><a href="/education/">Speaking &amp; Education</a></li><li><a href="/about/">About</a></li><li><a href="/#contact">Contact</a></li></ul></nav></div></header>
 <main><section class="article-hero"><div class="container"><div class="article-hero-content">
 <p class="eyebrow">AI Governance • IT Service Management</p><h1>Who Owns the AI Agent When an Employee Leaves?</h1>
-<p class="article-subtitle">An employee leaves on Friday. On Monday, the AI agent they built is still issuing credits. How would you know, and who can stop it?</p><p class="article-meta">By Mark Patnaude • <time datetime="2026-12-29">December 29, 2026</time></p></div></div></section>
+<p class="article-subtitle">An employee leaves on Friday. On Monday, the AI agent they built is still issuing credits. How would you know, and who can stop it?</p><p class="article-meta">By Mark Patnaude • <time datetime="2026-12-29">December 29, 2026</time></p></div>
+<img class="article-hero-art" src="/images/ai-agent-empty-chair.jpg" width="1672" height="941" fetchpriority="high" alt="An empty desk chair and a packed box beside a monitor showing automated invoice approvals.">
+</div></section>
 <article class="article-section"><div class="container"><div class="article-body">
 <p>For years, one of the questions IT has had to answer when someone leaves an organization is pretty straightforward. What does this person have access to, and when does that access need to be removed?</p>
 <p>I’d like to add a question to that conversation.</p>
